@@ -1,0 +1,11 @@
+{
+  "name": "Love By Chance — Lector",
+  "short_name": "Love By Chance",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#171717",
+  "theme_color": "#171717",
+  "description": "Lector personal de Love By Chance, disponible sin conexión."
+}
